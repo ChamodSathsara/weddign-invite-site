@@ -45,17 +45,18 @@ export function PhysicalInvitationDownload({ guestName }: { guestName: string | 
         fetch(PDF_URL)
       ]);
       if (!response.ok) throw new Error('PDF unavailable');
-      const document = await PDFDocument.load(await response.arrayBuffer());
-      const page = document.getPages()[0];
+      const template = await PDFDocument.load(await response.arrayBuffer());
+      const document = await PDFDocument.create();
+      const [page] = await document.copyPages(template, [0]);
+      document.addPage(page);
       const font = await document.embedFont(StandardFonts.TimesRomanItalic);
-      const maxWidth = page.getWidth() - 150;
-      let fontSize = 17;
-      while (font.widthOfTextAtSize(cleanName, fontSize) > maxWidth && fontSize > 10) fontSize -= 0.5;
+      // Guest line spans x=63–300, 247 points from the top of the invitation.
+      const fontSize = Math.min(15, 232 / font.widthOfTextAtSize(cleanName, 1));
       const textWidth = font.widthOfTextAtSize(cleanName, fontSize);
 
       page.drawText(cleanName, {
-        x: (page.getWidth() - textWidth) / 2,
-        y: page.getHeight() * 0.39,
+        x: 181.5 - textWidth / 2,
+        y: page.getHeight() - 242,
         size: fontSize,
         font,
         color: rgb(0.36, 0.23, 0.12)
