@@ -24,7 +24,7 @@ export const wedding = {
   /** Leave null to hide the dress code row entirely. */
   dressCode: null as null | {en: string;si: string;},
   rsvp: {
-    deadlineISO: '2026-12-01T23:59:59+05:30',
+    deadlineISO: '2027-01-13T23:59:59.999+05:30',
     /** 'close' = form closes after deadline · 'allowLate' = still accepts, with a notice */
     deadlineMode: 'close' as 'close' | 'allowLate',
     maxGuests: 6,

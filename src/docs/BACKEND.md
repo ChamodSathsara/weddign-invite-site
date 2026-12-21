@@ -9,7 +9,7 @@ and stores the response only on the guest's own device — nothing is faked or s
 
 ```
 DATABASE_URL="postgresql://USER:PASSWORD@HOST:5432/wedding?sslmode=require"
-RSVP_DEADLINE="2026-12-01T23:59:59+05:30"
+RSVP_DEADLINE="2027-01-13T23:59:59.999+05:30"
 RSVP_DEADLINE_MODE="close"        # close | allowLate
 RSVP_MAX_GUESTS="4"
 RATE_LIMIT_PER_MINUTE="5"

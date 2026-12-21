@@ -146,7 +146,7 @@ export const en = {
   },
   rsvp: {
     title: 'RSVP',
-    deadline: 'Kindly respond by 1st December 2026',
+    deadline: 'Kindly respond by 13 January 2027',
     fullName: 'Full Name',
     namePlaceholder: 'Enter your full name',
     attending: 'Will you be attending?',
