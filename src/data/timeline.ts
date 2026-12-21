@@ -11,4 +11,4 @@ export const timeline: TimelineItem[] = [
 { id: 'arrival', time: { en: '9:00 AM', si: 'පෙ.ව. 9:00' } },
 { id: 'poruwa', time: { en: '9:28 AM', si: 'පෙ.ව. 9:28' } },
 { id: 'celebrations', time: null },
-{ id: 'farewell', time: { en: '3:30 PM', si: 'ප.ව. 3:30' } }];
+{ id: 'farewell', time: { en: '3:15 PM', si: 'ප.ව. 3:15' } }];
