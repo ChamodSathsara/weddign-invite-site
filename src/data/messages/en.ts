@@ -87,7 +87,7 @@ export const en = {
       {
         date: '09 August 2016',
         title: 'Our First Adventure',
-        body: 'Bellanwila Temple and its beautiful nearby gardens witnessed many unforgettable moments in our love story. That lovely day together, filled with laughter and happiness, remains an enduring memory in our hearts.'
+        body: 'Our first adventure together was filled with laughter, happiness, and unforgettable moments. That beautiful day became a cherished memory and marked the beginning of many wonderful journeys we would share.'
       },
       {
         date: '10 November 2026',
