@@ -3,7 +3,7 @@
  * Edit here — every section reads from this file.
  */
 export const wedding = {
-  bride: { en: 'Samanali', si: 'සමනලී' },
+  bride: { en: 'Samanali', si: 'සමනලි' },
   groom: { en: 'Chamod', si: 'චමෝද්' },
   timezone: 'Asia/Colombo',
   /** Calendar date of the wedding in Asia/Colombo (YYYY-MM-DD) */
