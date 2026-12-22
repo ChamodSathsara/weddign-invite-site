@@ -26,11 +26,12 @@ export const en = {
     location: 'Location',
     rsvp: 'RSVP'
   },
+  recipient: { single: 'you', couple: 'you both', family: 'you all' },
   envelope: {
     greeting: 'Dear {name}',
     fallbackGuest: 'Dear Beloved Guest',
     together: 'Together with their families',
-    request: 'request the honour of your presence at their wedding',
+    request: 'cordially invite {recipient} to their wedding',
     date: '20 · 01 · 2027',
     open: 'Open Invitation',
     soundHint: 'Best enjoyed with sound on'
@@ -47,7 +48,7 @@ export const en = {
     titleAfter: '',
     date: '20 January 2027',
     personal: 'Dear {name},',
-    body: 'Two hearts, two families, one beautiful beginning. With joy, we invite you to share the morning we become one.',
+    body: 'Two hearts, two families, one beautiful beginning. With joy, we invite {recipient} to share the morning we become one.',
     cta: 'Explore Our Invitation',
     portraitAlt: 'Illustration of Samanali and Chamod in traditional white wedding attire, smiling at each other'
   },

@@ -38,7 +38,7 @@ export function WeddingSite({ guest }: {guest: Guest;}) {
       <TopNav active={active} />
       <MobileControls />
       <main id="main" className="pb-[calc(64px+env(safe-area-inset-bottom))] md:pb-0">
-        <Hero guestName={guest.name} />
+        <Hero guest={guest} />
         <WeddingHallScroll />
         <OurStory />
         <EventDetails />

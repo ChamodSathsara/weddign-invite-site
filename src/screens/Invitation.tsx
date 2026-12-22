@@ -36,7 +36,7 @@ export function Invitation({ startAt }: {startAt: InvitationPhase;}) {
 
   return (
     <AnimatePresence mode="wait">
-      {phase === 'envelope' && <EnvelopeScene key="envelope" guestName={guest.name} onOpen={handleOpen} />}
+      {phase === 'envelope' && <EnvelopeScene key="envelope" guest={guest} onOpen={handleOpen} />}
       {phase === 'intro' && <IntroVideo key="intro" onDone={handleIntroDone} />}
       {phase === 'site' && <WeddingSite key="site" guest={guest} />}
     </AnimatePresence>

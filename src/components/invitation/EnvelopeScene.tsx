@@ -10,7 +10,7 @@ import { LanguageSwitcher } from '../navigation/LanguageSwitcher';
 import { CouplePortrait } from './CouplePortrait';
 
 interface EnvelopeSceneProps {
-  guestName: string | null;
+  guest: import('../../hooks/useGuest').Guest;
   onOpen: () => void;
 }
 
@@ -20,7 +20,7 @@ const item = {
   show: { opacity: 1, y: 0, transition: { duration: 0.3, ease: EASE } }
 };
 
-export function EnvelopeScene({ guestName, onOpen }: EnvelopeSceneProps) {
+export function EnvelopeScene({ guest: { name: guestName, audience }, onOpen }: EnvelopeSceneProps) {
   const { m, locale } = useI18n();
   const greeting = guestName ? fmt(m.envelope.greeting, { name: guestName }) : m.envelope.fallbackGuest;
 
@@ -65,7 +65,7 @@ export function EnvelopeScene({ guestName, onOpen }: EnvelopeSceneProps) {
           {m.common.names}
         </motion.h1>
         <motion.p variants={item} className="relative mx-auto mt-1 max-w-[280px] text-[15px] leading-relaxed text-brown">
-          {m.envelope.request}
+          {fmt(m.envelope.request, { recipient: m.recipient[audience] })}
         </motion.p>
         <motion.div variants={item} className="relative mt-3">
           <OrnamentDivider />
