@@ -23,7 +23,7 @@ function readInitialLocale(): Locale {
   } catch {
 
     /* storage unavailable */}
-  return 'si';
+  return 'en';
 }
 
 export function LanguageProvider({ children }: {children: React.ReactNode;}) {
