@@ -20,7 +20,7 @@ export function Hero({ guest: { name: guestName, audience } }: { guest: import('
   const { m, locale } = useI18n();
   const [beforeName, afterName] = m.hero.personal.split('{name}');
   const [beforeRecipient, afterRecipient] = m.hero.body.split('{recipient}');
-  const highlight = 'font-bold text-brown underline decoration-gold/60 decoration-2 underline-offset-4';
+  const highlight = 'box-decoration-clone rounded-md bg-[#f8e3b6] px-1.5 py-0.5 font-bold text-[#512912] shadow-[inset_0_-2px_0_#c28b39]';
 
   return (
     <section id="home" aria-labelledby="home-title" className="warm-glow relative overflow-hidden bg-ivory pb-24 pt-20 md:flex md:min-h-[100svh] md:items-center md:pb-16 md:pt-24">
@@ -32,7 +32,7 @@ export function Hero({ guest: { name: guestName, audience } }: { guest: import('
         <div className="order-2 text-center md:order-1 md:text-left">
           {guestName &&
           <motion.p {...rise(0)} className="font-serif text-xl italic text-brown-soft">
-              {beforeName}<strong className={`${highlight} text-2xl [overflow-wrap:anywhere]`}>{guestName}</strong>{afterName}
+              {beforeName}<strong className={`${highlight} text-[28px] leading-snug [overflow-wrap:anywhere]`}>{guestName}</strong>{afterName}
             </motion.p>
           }
           <motion.h1 {...rise(0.05)} id="home-title" className="mt-2 outline-none">
@@ -59,7 +59,7 @@ export function Hero({ guest: { name: guestName, audience } }: { guest: import('
           </motion.div>
 
           <motion.p {...rise(0.15)} className="mx-auto mt-5 max-w-md text-[17px] leading-relaxed text-brown-soft md:mx-0">
-            {beforeRecipient}<strong className={`${highlight} whitespace-nowrap`}>{m.recipient[audience]}</strong>{afterRecipient}
+            {beforeRecipient}<strong className={`${highlight} whitespace-nowrap text-[19px]`}>{m.recipient[audience]}</strong>{afterRecipient}
           </motion.p>
 
           <motion.div {...rise(0.2)} className="mt-8">
